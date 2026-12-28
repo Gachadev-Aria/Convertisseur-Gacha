@@ -18,13 +18,11 @@ The project started in november 2025.
 - ✅ Disponible languages: french, english.
 
 ## 📸 Preview
-| On a Phone |
-| --- |
-| [<img src="app\assets\Hompage Phone.jpg">]() |
+# Phone preview
+[<img src="app\assets\Hompage Phone.jpg">]()
 
-| On a PC |
-| --- |
-| [<img src="app\assets\Hompage PC.jpg">]() |
+# PC preview
+[<img src="app\assets\Hompage PC.jpg">]()
 
 ## 📌 About the project: the used tools
 - **Code editor**: Visual Studio Code
