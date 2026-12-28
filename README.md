@@ -17,6 +17,10 @@ The project started in november 2025.
 - ✅ Form in case of convertion problem
 - ✅ Disponible languages: french, english.
 
+## 📸 Preview
+| On a PC | On a phone |
+| --- | --- |
+| ![app\assets\Hompage PC.jpg] | ![app\assets\Hompage Phone.jpg]|
 
 ## 📌 About the project: the used tools
 - **Code editor**: Visual Studio Code
