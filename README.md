@@ -1,86 +1,74 @@
-# 🌐 Convertisseur de codes internes Gacha
+# 🌐 Gacha internal codes converter
 
-## Description: 
-Un site web gratuit permettant de réussir l'exportation de vos personnages:
-- De Gacha Life à Gacha Club/Plus
-- De Gacha Club à Gacha Life 2
-- De Gacha Life à Gacha Life 2 (basique)
+* [README en français](README.fr.md)
 
-Le projet a commencé au mois de novembre 2025.
+## Description:
+A free website that allows the exportation of OCs from:
+- Gacha Life to Gacha Club/PLus
+- Gacha Club/Plus to Gacha Life 2
+- Gacha Life to Gacha Life 2
+- Gacha Club to Gacha Nebula
+- Gacha Life to Gacha Nebula
 
----
-## Version actuelle:
-v0.11.1-beta
+The project started in november 2025.
 
-## Langues disponibles:
-- Français
-- Anglais
+## 📸 Preview
+|  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
 
----
-## 📸 Aperçu
-### Accueil
-![Capture d'écran 1 du site](assets/capture_site_accueil.png)
 
-### Conversion de Gacha Life à Gacha Club/Plus
-![Capture d'écran 1 du site](assets/capture1_gl_gc.png)
-![Capture d'écran 2 du site](assets/capture2_gl_gc.png)
+## 🚀 Features
+- ✅ Report on the errors for the user
+- ✅ Form in case of convertion problem
+- ✅ Anonymous
+- ✅ Disponible languages: french, english.
 
-### Conversion de Gacha Club à Gacha Life 2
-![Capture d'écran 1 du site](assets/capture1_gc_gl2.png)
-![Capture d'écran 2 du site](assets/capture2_gc_gl2.png)
-![Capture d'écran 3 du site](assets/capture3_gc_gl2.png)
 
-### Conversion de Gacha Life à Gacha Life 2
-![Capture d'écran 1 du site](assets/capture1_gl_gl2.png)
-![Capture d'écran 2 du site](assets/capture2_gl_gl2.png)
-![Capture d'écran 3 du site](assets/capture3_gl_gl2.png)
-
----
-
-## 🚀 Fonctionnalités
-- 📃 Rapport bilingue sur les erreurs pour l'utilisateur
-- 📩 Formulaire bilingue en cas de problème de transcription
-- ➡️ 3 conversions fonctionnelles et d'autres à venir.
-- Totalement anonyme !
-
----
-
-## 📌 État actuel 
-✅ Frontend : Fonctionnel et navigable.
-✅ Backend : Complet. (conversion GLGL2 non fonctionnelle)
-✅ Database Document : Complet pour son état actuel.
-✅ Sécurité (Note: A d'après Security Headers)
-✅ Captcha fonctionnel, et formulaire Google simplifié.
-❌ Fonctionnalités manquantes : transcription totale des poses.
-
----
-
-## 🔜 Prochaines étapes à venir
-- Résoudre les potentielles erreurs de transcription et bugs possibles lors de la conversion transmises par mail.
-- Faire la suite de la transcription des poses.
-- Ajouter la conversion de Gacha Club vers Gacha Nebula ensuite de Gacha Life vers Gacha Nebula
-- Ajouter des images décoratives pour les boutons.
-
----
-
-## 📌 **À propos du projet**
+## 📌 About the project: the used tools
+- **Code editor**: Visual Studio Code
 - **Backend** : Python (Flask)
 - **Frontend** : HTML, CSS, JavaScript
-- **Déploiement** : Render
-- **Database**: JSON (traductions), Redis (rate-limiting)
-- **Achat du nom de domaine**: Scaleway
+- **Deployement** : Render
+- **Database** : Redis
+- **IA** : Chat Mistral
+- **Games** : Gacha Life, Gacha Club, Gacha Plus, Gacha Life 2, Gacha Nebula
+- **For the form** : Google Forms, Google Sheets, Apps Script
+- **Others** :
+    - (Microsoft Designer (Tuto images, not visible for now))
+    - Real Favicon Generator (Favicons)
+    - ImageColorPicker (Colors)
+    - Reverso (Translation help)
+    - Scaleway (Domain name purchase)
 
----
+## 📃Credits
 
-## 🤖 Utilisation de l'IA
-Ce projet a été développé avec l'aide d'outils d'intelligence artificielle (Mistral AI).
+### Gacha Life 2 poses
+* [EmadowLunar](https://www.youtube.com/@Emadow_sokai)
 
-**Ma contribution** inclut :
-- L'architecture globale du projet.
-- Une bonne partie du design visuel.
-- La logique métier et les fonctionnalités principales.
-- Les tests et la documentation.
+### 🖼️ Icons
+* [Lunime](https://www.lunime.com/)
 
----
+## 🔎Testers
+* Hajar - Beta-tester for the UI - Friend
+
+## 🤖 IA use
+This project was developped with the IA help.
+
+**My contribution** includes:
+- The main idea of course
+- The global architecture of the project.
+- A good part of the visual design.
+- The business logic and the principal features.
+- The tests and the documentation.
+
+## 🔜 Next steps
+* Follow up on the poses' transcription
+* Start the spanish traduction.
+* 'Finish' and polish all the conversions
+* (Add the downloading feature for the poses)
+* Improve the backend to make the convertion quicker
+* Put a better tutorial
+
 ## 📧 Contact
-Vous pouvez me contacter par mail: aria.and.idriss@gmail.com
+
+You can contact me by email: aria.and.idriss@gmail.com.
