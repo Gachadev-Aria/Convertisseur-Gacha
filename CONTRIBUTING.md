@@ -10,6 +10,9 @@ You read the repo and want to contribute ? Here the suggestions that I accept:
   - Python files from [services](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/services) (documentations, merging, seperating or enhancing functions)
   - Python files from [routes](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/routes) (managing routes, posts)
 
+If you want, your name (or alias) will be written in the testors and help part.
+And for a next release, a dedicated page/section will be created for the credits, testors, and help.
+
 ### 🤔 How to report a convertion problem ?
 
 - You can send me an email
