@@ -6,7 +6,7 @@
 A free website that allows the exportation of OCs from:
 - Gacha Life to Gacha Club/PLus
 - Gacha Club/Plus to Gacha Life 2
-- Gacha Life to Gacha Life 2
+- Gacha Life to Gacha Life 2 (not available yet)
 - Gacha Club to Gacha Nebula
 - Gacha Life to Gacha Nebula
 
