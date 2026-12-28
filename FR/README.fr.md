@@ -17,10 +17,10 @@ Le projet a commencé au mois de novembre 2025.
 
 ## 📸 Aperçu
 ### Sur smartphone
-[<img src="assets\Homepage Phone.jpg">]()
+[<img src="..\assets\Homepage Phone.jpg">]()
 
 ### Sur ordinateur
-[<img src="assets\Homepage PC.jpg">]()
+[<img src="..\assets\Homepage PC.jpg">]()
 
 ## 📌 À propos du projet: les outils utilisés
 - **Editeur de code**: Visual Studio Code
