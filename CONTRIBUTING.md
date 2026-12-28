@@ -6,7 +6,7 @@ You tested the website and wanna give me a feedback ? You can send me an email (
 You read the repo and want to contribute ? Here the suggestions that I accept:
   - HTML files (UI, translating system)
   - JS files (merging common script from HTML files)
-  - JSON files from [pages](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/static/pages) (translations)
+  - JSON files (translations)
   - Python files from [services](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/services) (documentations, merging, seperating or enhancing functions)
   - Python files from [routes](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/routes) (managing routes, posts)
 
