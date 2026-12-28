@@ -10,6 +10,9 @@ Tu as lu le dépot et tu souhaites contribuer ? Voici les suggestions acceptées
   - fichiers Python de [services](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/services) (documentations, rassembler, séparer ou améliorer des fonctions)
   - fichiers Python de [routes](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/routes) (routes et requêtes posts)
 
+Si tu le souhaite, ton nom (ou alias) sera écrit dans le ou les sections _aides_, _testeurs_, _crédits_.
+Et pour une future version, une page ou une section y sera principalement dédiée. 
+
 ### 🤔 Comment signaler un problème de conversion ?
 
 - Tu peux m'envoyer un mail
