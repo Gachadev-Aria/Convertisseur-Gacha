@@ -19,10 +19,10 @@ The project started in november 2025.
 
 ## 📸 Preview
 ### Phone preview
-![<img src="assets\Homepage Phone.jpg">]()
+[<img src="assets\Homepage Phone.jpg">]()
 
 ### PC preview
-![<img src="assets\Homepage PC.jpg">]()
+[<img src="assets\Homepage PC.jpg">]()
 
 ## 📌 About the project: the used tools
 - **Code editor**: Visual Studio Code
