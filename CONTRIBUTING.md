@@ -1,6 +1,6 @@
 # What if you want to be part of the project ?
 
-### What I am looking for
+### ☝🏽 What I am looking for
 
 You tested the website and wanna give me a feedback ? You can send me an email (Subject: About the Gacha Converter)
 You read the repo and want to contribute ? Here the suggestions that I accept:
@@ -10,7 +10,7 @@ You read the repo and want to contribute ? Here the suggestions that I accept:
   - Python files from [services](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/services) (documentations, merging, seperating or enhancing functions)
   - Python files from [routes](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo/tree/main/app/routes) (managing routes, posts)
 
-# How to report a convertion problem
+### 🤔 How to report a convertion problem ?
 
 - You can send me an email
 - You can fill out the form from the website
