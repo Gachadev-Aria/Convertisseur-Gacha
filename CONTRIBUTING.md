@@ -17,3 +17,10 @@ And for a next release, a dedicated page/section will be created for the credits
 
 - You can send me an email
 - You can fill out the [form](https://docs.google.com/forms/d/e/1FAIpQLSfVnp26DoTPZx9CioLSz14-MI-vdjxVNnYKlr368PlIeOVaJQ/viewform?usp=header) from the website
+
+### 📖 Vocabulary
+- GL -> Gacha Life
+- GC -> Gacha Club
+- GN -> Gacha Nebula
+- GP -> Gacha Plus
+- GL2 -> Gacha Life 2
