@@ -68,6 +68,7 @@ v0.11.1-beta
 - **Frontend** : HTML, CSS, JavaScript
 - **Déploiement** : Render
 - **Database**: JSON (traductions), Redis (rate-limiting)
+- **Nom de domaine**: Scaleway
 
 ---
 
