@@ -12,15 +12,9 @@ A free website that allows the exportation of OCs from:
 
 The project started in november 2025.
 
-## 📸 Preview
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-
-
 ## 🚀 Features
 - ✅ Report on the errors for the user
 - ✅ Form in case of convertion problem
-- ✅ Anonymous
 - ✅ Disponible languages: french, english.
 
 
@@ -66,7 +60,6 @@ This project was developped with the IA help.
 * Start the spanish traduction.
 * 'Finish' and polish all the conversions
 * (Add the downloading feature for the poses)
-* Improve the backend to make the convertion quicker
 * Put a better tutorial
 
 ## 📧 Contact
