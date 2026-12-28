@@ -1,6 +1,6 @@
 # 🌐 Convertisseur de codes internes Gacha
 
-## Description:
+## Description
 Un site web gratuit permettant de réussir l'exportation de vos OCs de:
 - Gacha Life à Gacha Club/PLus
 - Gacha Club/Plus à Gacha Life 2 (non disponible actuellement)
@@ -70,3 +70,6 @@ Ce projet a été développé avec l'aide de l'intelligence artificielle (Mistra
 
 ## 📧 Contact
 Vous pouvez me contacter par mail: aria.and.idriss@gmail.com.
+
+## You want to contribute ?
+Voir [CONTRUBUTING.fr.md](https://github.com/Gachadev-Aria/Convertisseur-Gacha/blob/main/FR/CONTRIBUTING.fr.md)
