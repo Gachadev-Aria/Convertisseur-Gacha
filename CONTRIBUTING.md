@@ -1,4 +1,5 @@
 # What if you want to be part of the project ?
+- [Comment contribuer ?](https://github.com/Gachadev-Aria/Convertisseur-Gacha/blob/main/FR/CONTRIBUTING.fr.md)
 
 ### ☝🏽 What I am looking for
 
