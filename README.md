@@ -71,3 +71,7 @@ This project was developped with the IA help.
 ## 📧 Contact
 
 You can contact me by email: aria.and.idriss@gmail.com.
+
+## You want to contribute ?
+
+See [CONTRUBUTING.md](https://github.com/Gachadev-Aria/Convertisseur-Gacha/edit/main/CONTRIBUTING.md)
