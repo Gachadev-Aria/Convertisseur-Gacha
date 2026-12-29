@@ -1,6 +1,6 @@
 # 🌐 Gacha internal codes converter
 
-* [README en français](README.fr.md)
+* [README en français](https://github.com/Gachadev-Aria/Convertisseur-Gacha/blob/main/FR/README.fr.md)
 
 ## Description:
 A free website that allows the exportation of OCs from:
