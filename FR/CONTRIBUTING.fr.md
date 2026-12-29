@@ -2,7 +2,7 @@
 
 ### ☝🏽 Ce que je recherche
 
-Tu as tester le site et tu souhaites me donner un retour ? Tu peux me contacter par email (Objet: A propos du Convertisseur Gacha)
+Tu as testé le site et tu souhaites me donner un retour ? Tu peux me contacter par email (Objet: A propos du Convertisseur Gacha)
 Tu as lu le dépot et tu souhaites contribuer ? Voici les suggestions acceptées:
   - fichiers HTML (UI, système de traductions)
   - fichiers JS (regrouper les scripts des fichiers HTML)
