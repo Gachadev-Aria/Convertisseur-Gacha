@@ -15,8 +15,8 @@ Et pour une future version, une page ou une section y sera principalement dédi�
 
 ### 🤔 Comment signaler un problème de conversion ?
 
-- Tu peux m'envoyer un mail
-- Tu peux remplir le [formulaire](https://docs.google.com/forms/d/e/1FAIpQLSemgLCNqPeFHSxJ1MYEJaQXKPstpPzZP83grGraWSYMxXVsdg/viewform?usp=header) accessible depuis le site 
+- Tu peux m'envoyer un mail.
+- Tu peux remplir le [formulaire](https://docs.google.com/forms/d/e/1FAIpQLSemgLCNqPeFHSxJ1MYEJaQXKPstpPzZP83grGraWSYMxXVsdg/viewform?usp=header) accessible depuis le site. 
 
 ### 📖 Vocabulaire
 - GL -> Gacha Life
