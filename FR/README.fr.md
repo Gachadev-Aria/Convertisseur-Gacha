@@ -3,7 +3,7 @@
 ## Description
 Un site web gratuit permettant de réussir l'exportation de vos OCs de:
 - Gacha Life à Gacha Club/PLus
-- Gacha Club/Plus à Gacha Life 2 (non disponible actuellement)
+- Gacha Club/Plus à Gacha Life 2 (non totalement fonctionnelle)
 - Gacha Life à Gacha Life 2
 - Gacha Club à Gacha Nebula
 - Gacha Life à Gacha Nebula
