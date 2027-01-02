@@ -75,3 +75,5 @@ You can contact me by email: aria.and.idriss@gmail.com.
 ## You want to contribute ?
 
 See [CONTRUBUTING.md](https://github.com/Gachadev-Aria/Convertisseur-Gacha/blob/main/CONTRIBUTING.md)
+
+## [License MIT](https://github.com/Gachadev-Aria/Convertisseur-Gacha-Repo?tab=MIT-1-ov-file)
