@@ -64,7 +64,6 @@ Ce projet a été développé avec l'aide de l'intelligence artificielle (Mistra
 ## 🔜 Prochaines étapes
 * Faire la suite de la transcription des poses.
 * Commencer la traduction espagnole.
-* (Ajouter la possibilité de télécharger les poses.)
 * 'Finir' et perfectionner toutes les converstions.
 * Mettre un meilleur tutoriel.
 
