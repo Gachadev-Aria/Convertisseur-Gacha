@@ -39,17 +39,6 @@ Le projet a commencé au mois de novembre 2025.
     - Reverso (Aide de à la traduction)
     - Scaleway (Achat de nom de domaine)
 
-## 📃 Crédits
-
-### Pose dans Gacha Life 2
-* [EmadowLunar](https://www.youtube.com/@Emadow_sokai)
-
-### 🖼️ Icônes
-* [Lunime](https://www.lunime.com/)
-
-## 🔎 Testeurs
-* Hajar - Beta-testeuse pour l'UI - Amie
-
 ## 🤖 Utilisation de l'IA
 
 Ce projet a été développé avec l'aide de l'intelligence artificielle (Mistral AI).
