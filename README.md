@@ -40,17 +40,6 @@ The project started in november 2025.
     - Reverso (Translation help)
     - Scaleway (Domain name purchase)
 
-## 📃 Credits
-
-### Gacha Life 2 poses
-* [EmadowLunar](https://www.youtube.com/@Emadow_sokai)
-
-### 🖼️ Icons
-* [Lunime](https://www.lunime.com/)
-
-## 🔎 Testers
-* Hajar - Beta-tester for the UI - Friend
-
 ## 🤖 IA use
 This project was developped with the IA help.
 
