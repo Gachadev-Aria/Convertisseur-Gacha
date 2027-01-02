@@ -65,7 +65,6 @@ This project was developped with the IA help.
 * Follow up on the poses' transcription
 * Start the spanish traduction.
 * 'Finish' and polish all the conversions
-* (Add the downloading feature for the poses)
 * Put a better tutorial
 
 ## 📧 Contact
